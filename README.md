@@ -83,7 +83,7 @@
 
 <br />
 
-### 📂 Featured Portfolio Projects
+### 📂 Projects
 
 <table>
   <tr>
