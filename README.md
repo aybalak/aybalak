@@ -1,66 +1,139 @@
 <div align="center">
 
-# Aybala Karadag
+<br />
 
-**Statistics Undergraduate | Data Analytics & Statistical Modeling**
+<h1>Aybala Karadağ</h1>
 
-<a href="https://linkedin.com/in/kaybala" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-134E4A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+<p>
+  <strong>Statistics Undergraduate</strong> &nbsp;•&nbsp; <strong>Data Analytics</strong> &nbsp;•&nbsp; <strong>Statistical Modeling</strong>
+</p>
+
+<p>
+  <a href="https://linkedin.com/in/kaybala" target="_blank">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-134E4A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+<br />
 
 </div>
 
 ---
 
-### 👋 About Me
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <h3>👋 About Me</h3>
+      <p>
+        I am a <b>Statistics undergraduate</b> at <b>Mimar Sinan Fine Arts University</b>, passionate about transforming raw, complex datasets into rigorous statistical models and intuitive visual stories.
+      </p>
+      <p>
+        As an active member of the <i>MSGSÜ Data Science & Statistics Club</i>, I combine theoretical statistical foundations with hands-on programming to solve quantitative and business intelligence problems.
+      </p>
+    </td>
+    <td width="45%" valign="top">
+      <h3>🎯 Core Focus & Internship Goals</h3>
+      <ul>
+        <li><b>Data Analytics & EDA:</b> Statistical profiling, hypothesis testing, and pattern discovery.</li>
+        <li><b>Statistical Modeling:</b> Linear models, categorical data analysis, and regression.</li>
+        <li><b>Business Intelligence:</b> Interactive KPI dashboards in <b>R</b> & <b>Power BI</b>.</li>
+        <li><b>Quantitative Research:</b> Operations research & risk-return optimization.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-I am a **Statistics undergraduate** at **Mimar Sinan Fine Arts University**, focused on transforming raw datasets into actionable statistical insights and interactive dashboards.
+<br />
 
-- 🔭 **Currently exploring:** Statistical modeling, categorical data analysis, linear models, and interactive dashboards in **R** & **Power BI**.
-- 📊 **Core Focus:** Data Analysis, Exploratory Data Analysis (EDA), Quantitative Optimization, and Business Intelligence.
-- 🏛️ **Community:** Active member of the *MSGSÜ Data Science & Statistics Club*.
-- 🎯 **Open to:** **Data Analyst**, **Business Intelligence (BI)**, **Quantitative Research**, and **Statistics** internship opportunities.
+### 🛠️ Tech Stack & Analytical Toolkit
 
----
+<table>
+  <tr>
+    <th align="center" width="33%">📊 Statistical Computing</th>
+    <th align="center" width="33%">🐍 Data Manipulation</th>
+    <th align="center" width="33%">📈 BI & Documentation</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <br />
+      <img src="https://img.shields.io/badge/R-134E4A?style=for-the-badge&logo=r&logoColor=white" alt="R" /><br /><br />
+      <img src="https://img.shields.io/badge/Python-0F766E?style=for-the-badge&logo=python&logoColor=white" alt="Python" /><br /><br />
+      <img src="https://img.shields.io/badge/SPSS-1E293B?style=for-the-badge&logo=ibm&logoColor=white" alt="SPSS" /><br /><br />
+      <img src="https://img.shields.io/badge/C-334155?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+      <img src="https://img.shields.io/badge/C%23-115E59?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+      <br /><br />
+    </td>
+    <td align="center" valign="middle">
+      <br />
+      <img src="https://img.shields.io/badge/Pandas-1E293B?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /><br /><br />
+      <img src="https://img.shields.io/badge/NumPy-115E59?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /><br /><br />
+      <img src="https://img.shields.io/badge/Matplotlib-334155?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
+      <br /><br />
+    </td>
+    <td align="center" valign="middle">
+      <br />
+      <img src="https://img.shields.io/badge/Power_BI-134E4A?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" /><br /><br />
+      <img src="https://img.shields.io/badge/Excel-0F766E?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" /><br /><br />
+      <img src="https://img.shields.io/badge/LaTeX-1E293B?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX" /><br /><br />
+      <img src="https://img.shields.io/badge/Zotero-115E59?style=for-the-badge&logo=zotero&logoColor=white" alt="Zotero" />
+      <br /><br />
+    </td>
+  </tr>
+</table>
 
-### 🛠️ Tech Stack & Tools
-
-**Statistical Computing & Programming**  
-<img src="https://img.shields.io/badge/R-134E4A?style=flat-square&logo=r&logoColor=white" alt="R" /> <img src="https://img.shields.io/badge/Python-0F766E?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/SPSS-1E293B?style=flat-square&logo=ibm&logoColor=white" alt="SPSS" /> <img src="https://img.shields.io/badge/C-334155?style=flat-square&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/C%23-115E59?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-
-**Data Manipulation & Visualization**  
-<img src="https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-115E59?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Matplotlib-334155?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
-
-**Business Intelligence & Documentation**  
-<img src="https://img.shields.io/badge/Power%20BI-134E4A?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" /> <img src="https://img.shields.io/badge/Microsoft%20Excel-0F766E?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" /> <img src="https://img.shields.io/badge/LaTeX-1E293B?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" /> <img src="https://img.shields.io/badge/Zotero-115E59?style=flat-square&logo=zotero&logoColor=white" alt="Zotero" />
-
----
+<br />
 
 ### 📂 Featured Portfolio Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>📈 Demographic Dynamics & Aging Population Dashboard (Türkiye)</h4>
-      <p>Interactive demographic storytelling dashboard built with <b>R</b> (<code>flexdashboard</code>, <code>tidyverse</code>, <code>ggplot2</code>) analyzing official TÜİK datasets. Models median age and elderly population trajectories using OLS regression with automated Zotero citations.</p>
-      <code>R</code> • <code>flexdashboard</code> • <code>OLS Regression</code> • <code>TÜİK Data</code>
+      <p><sub>STATISTICAL STORYTELLING • R DASHBOARD</sub></p>
+      <h4>📈 Demographic Dynamics & Aging Population (Türkiye)</h4>
+      <p>
+        Built an interactive demographic dashboard analyzing official <b>TÜİK</b> datasets using <code>flexdashboard</code>, <code>tidyverse</code>, and <code>ggplot2</code>. Modeled median age and elderly population trajectories via <b>OLS regression</b> with automated academic citations.
+      </p>
+      <p>
+        <code>R</code> &nbsp;•&nbsp; <code>flexdashboard</code> &nbsp;•&nbsp; <code>OLS Regression</code> &nbsp;•&nbsp; <code>TÜİK</code>
+      </p>
     </td>
     <td width="50%" valign="top">
+      <p><sub>OPERATIONS RESEARCH • QUANTITATIVE FINANCE</sub></p>
       <h4>💹 Quantitative Portfolio Optimization & Risk Analysis</h4>
-      <p>Multi-scenario portfolio optimization model (Min-Risk, Max-Return, and Balanced) developed using the <b>Konno-Yamazaki Mean-Absolute Deviation (MAD)</b> linear programming framework across 20 BIST 100 equities.</p>
-      <code>Operations Research</code> • <code>Linear Programming</code> • <code>Financial Modeling</code>
+      <p>
+        Developed a multi-scenario investment optimization model (<i>Min-Risk</i>, <i>Max-Return</i>, and <i>Balanced</i>) utilizing the <b>Konno-Yamazaki Mean-Absolute Deviation (MAD)</b> linear programming framework across 20 <b>BIST 100</b> equities.
+      </p>
+      <p>
+        <code>Linear Programming</code> &nbsp;•&nbsp; <code>MAD Framework</code> &nbsp;•&nbsp; <code>BIST 100</code>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <p><sub>BUSINESS INTELLIGENCE • EDUCATIONAL ANALYTICS</sub></p>
       <h4>🎓 Student Performance Dashboard</h4>
-      <p>Exploratory analysis of educational datasets to identify key drivers behind academic grades and attendance patterns, presented through an interactive KPI dashboard with dynamic slicers.</p>
-      <code>Power BI</code> • <code>Microsoft Excel</code> • <code>Data Visualization</code>
+      <p>
+        Conducted exploratory data analysis on academic datasets to uncover key drivers behind grade distributions and attendance patterns, delivering an interactive <b>KPI dashboard</b> with dynamic slicers.
+      </p>
+      <p>
+        <code>Power BI</code> &nbsp;•&nbsp; <code>Microsoft Excel</code> &nbsp;•&nbsp; <code>KPI Design</code>
+      </p>
     </td>
     <td width="50%" valign="top">
+      <p><sub>EXPLORATORY DATA ANALYSIS • STATISTICAL PROFILING</sub></p>
       <h4>🚢 Titanic Exploratory Data Analysis & Dashboard</h4>
-      <p>End-to-end data cleaning, missing-value handling, and statistical profiling of passenger survival distributions across demographic segments, visualized via interactive Power BI reports.</p>
-      <code>Power BI</code> • <code>EDA</code> • <code>Statistical Profiling</code>
+      <p>
+        Executed end-to-end data cleaning, missing-value imputation, and demographic survival profiling, translating statistical findings into clear, interactive <b>Power BI</b> visual reports.
+      </p>
+      <p>
+        <code>Power BI</code> &nbsp;•&nbsp; <code>Data Cleaning</code> &nbsp;•&nbsp; <code>EDA</code>
+      </p>
     </td>
   </tr>
 </table>
+
+<br />
+
+<div align="center">
+  <sub>Open to <b>Data Analyst</b>, <b>Business Intelligence</b>, and <b>Statistics</b> Internship Opportunities</sub>
+</div>
