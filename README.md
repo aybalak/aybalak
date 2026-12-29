@@ -64,9 +64,3 @@ I am a **Statistics undergraduate** at **Mimar Sinan Fine Arts University**, foc
     </td>
   </tr>
 </table>
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aybalak&show_icons=true&title_color=134E4A&icon_color=0F766E&text_color=1E293B&bg_color=FFFFFF&border_color=CBD5E1&hide_border=false" height="165" alt="GitHub Stats" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aybalak&layout=compact&title_color=134E4A&text_color=1E293B&bg_color=FFFFFF&border_color=CBD5E1&hide_border=false" height="165" alt="Top Languages" />
-</div>
