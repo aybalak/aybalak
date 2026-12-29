@@ -2,7 +2,7 @@
 
 <br />
 
-<h1>Aybala Karadağ</h1>
+<h1>Aybala Karadag</h1>
 
 <p>
   <strong>Statistics Undergraduate</strong> &nbsp;•&nbsp; <strong>Data Analytics</strong> &nbsp;•&nbsp; <strong>Statistical Modeling</strong>
