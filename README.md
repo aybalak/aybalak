@@ -1,6 +1,6 @@
 <div align="center">
 
-# Aybala Karadağ
+# Aybala Karadag
 
 **Statistics Undergraduate | Data Analytics & Statistical Modeling**
 
@@ -29,10 +29,10 @@ I am a **Statistics undergraduate** at **Mimar Sinan Fine Arts University**, foc
 <img src="https://img.shields.io/badge/R-134E4A?style=flat-square&logo=r&logoColor=white" alt="R" /> <img src="https://img.shields.io/badge/Python-0F766E?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/SPSS-1E293B?style=flat-square&logo=ibm&logoColor=white" alt="SPSS" /> <img src="https://img.shields.io/badge/C-334155?style=flat-square&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/C%23-115E59?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
 
 **Data Manipulation & Visualization**  
-<img src="https://img.shields.io/badge/tidyverse-0F766E?style=flat-square&logo=r&logoColor=white" alt="tidyverse" /> <img src="https://img.shields.io/badge/ggplot2-134E4A?style=flat-square&logo=r&logoColor=white" alt="ggplot2" /> <img src="https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-115E59?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Matplotlib-334155?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-115E59?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Matplotlib-334155?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
 
 **Business Intelligence & Documentation**  
-<img src="https://img.shields.io/badge/Power%20BI-134E4A?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" /> <img src="https://img.shields.io/badge/Microsoft%20Excel-0F766E?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" /> <img src="https://img.shields.io/badge/Quarto-334155?style=flat-square&logo=quarto&logoColor=white" alt="Quarto" /> <img src="https://img.shields.io/badge/LaTeX-1E293B?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" /> <img src="https://img.shields.io/badge/Zotero-115E59?style=flat-square&logo=zotero&logoColor=white" alt="Zotero" />
+<img src="https://img.shields.io/badge/Power%20BI-134E4A?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" /> <img src="https://img.shields.io/badge/Microsoft%20Excel-0F766E?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" /> <img src="https://img.shields.io/badge/LaTeX-1E293B?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" /> <img src="https://img.shields.io/badge/Zotero-115E59?style=flat-square&logo=zotero&logoColor=white" alt="Zotero" />
 
 ---
 
