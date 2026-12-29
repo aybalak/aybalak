@@ -14,7 +14,7 @@
 
 ### 👋 About Me
 
-I am a **Statistics undergraduate** at **Mimar Sinan Fine Arts University** (GPA: **3.81/4.00**) and a **European Union (EU) Merit Scholarship** recipient, focused on transforming raw datasets into actionable statistical insights and interactive dashboards.
+I am a **Statistics undergraduate** at **Mimar Sinan Fine Arts University**, focused on transforming raw datasets into actionable statistical insights and interactive dashboards.
 
 - 🔭 **Currently exploring:** Statistical modeling, categorical data analysis, linear models, and interactive dashboards in **R** & **Power BI**.
 - 📊 **Core Focus:** Data Analysis, Exploratory Data Analysis (EDA), Quantitative Optimization, and Business Intelligence.
@@ -64,14 +64,6 @@ I am a **Statistics undergraduate** at **Mimar Sinan Fine Arts University** (GPA
     </td>
   </tr>
 </table>
-
----
-
-### 🏆 Honors & Education
-
-- **BSc in Statistics** — *Mimar Sinan Fine Arts University* (2024 – Present) | **GPA: 3.81 / 4.00**
-- **European Union (EU) Scholarship Recipient (2026 – 2027)** — Awarded merit-based scholarship for academic excellence.
-- **High School Valedictorian & Summa Cum Laude** — Graduated 1st in class with a **95.31 / 100.00** GPA.
 
 ---
 
